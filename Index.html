@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ENGL 2123 British Literature II Flyer</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .flyer {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            max-width: 600px;
+            width: 100%;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .course-title {
+            background: linear-gradient(45deg, #ff6b6b, #ee5a24);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-size: 2.2rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: -1px;
+            margin-bottom: 5px;
+        }
+
+        .subtitle {
+            color: #666;
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+
+        .meme-section {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            border-radius: 15px;
+            color: white;
+            padding: 20px;
+            margin: 20px 0;
+            text-align: center;
+            position: relative;
+        }
+
+        .meme-text {
+            font-size: 1.3rem;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .drake-meme {
+            display: grid;
+            grid-template-columns: 80px 1fr;
+            grid-gap: 15px;
+            margin: 20px 0;
+            background: #f8f9fa;
+            border-radius: 12px;
+            padding: 15px;
+        }
+
+        .drake-emoji {
+            font-size: 3rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .drake-text {
+            display: flex;
+            align-items: center;
+            font-weight: 600;
+            color: #333;
+        }
+
+        .drake-no {
+            opacity: 0.5;
+        }
+
+        .drake-yes {
+            color: #10ac84;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .info-card {
+            background: linear-gradient(135deg, #a8edea, #fed6e3);
+            border-radius: 12px;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .info-card h3 {
+            color: #333;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+
+        .info-card p {
+            color: #666;
+            font-weight: 600;
+        }
+
+        .highlights {
+            background: #fff3cd;
+            border-radius: 12px;
+            padding: 15px;
+            margin: 20px 0;
+            border-left: 5px solid #ffc107;
+        }
+
+        .highlights h3 {
+            color: #856404;
+            font-weight: 700;
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+
+        .highlights ul {
+            color: #856404;
+            font-weight: 600;
+            line-height: 1.6;
+            list-style: none;
+        }
+
+        .highlights li {
+            margin-bottom: 8px;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .highlights li::before {
+            content: "✨";
+            position: absolute;
+            left: 0;
+        }
+
+        .cta {
+            background: linear-gradient(45deg, #ff6b6b, #ee5a24);
+            color: white;
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .cta h3 {
+            font-size: 1.5rem;
+            font-weight: 800;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .cta p {
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+
+        .professor-tag {
+            background: #e3f2fd;
+            color: #1565c0;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-weight: 700;
+            display: inline-block;
+            margin: 10px 0;
+        }
+
+        .sparkles {
+            position: absolute;
+            font-size: 2rem;
+            opacity: 0.7;
+        }
+
+        .sparkle-1 { top: 20px; right: 30px; animation: float 3s ease-in-out infinite; }
+        .sparkle-2 { bottom: 100px; left: 40px; animation: float 3s ease-in-out infinite 1.5s; }
+        .sparkle-3 { top: 50%; right: 20px; animation: float 3s ease-in-out infinite 0.5s; }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .literati-flex {
+            background: #f1f3f4;
+            border-radius: 12px;
+            padding: 15px;
+            margin: 15px 0;
+            text-align: center;
+        }
+
+        .literati-flex .big-text {
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: #333;
+            margin-bottom: 8px;
+        }
+
+        .literati-flex .small-text {
+            color: #666;
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="flyer">
+        <div class="sparkles sparkle-1">✨</div>
+        <div class="sparkles sparkle-2">📚</div>
+        <div class="sparkles sparkle-3">💯</div>
+        
+        <div class="header">
+            <h1 class="course-title">ENGL 2123</h1>
+            <p class="subtitle">British Literature II • Spring 2056</p>
+            <div class="professor-tag">Prof. James Laughton</div>
+        </div>
+
+        <div class="meme-section">
+            <div class="meme-text" style="color: white;">Forget lecture halls where you zone out—this is all about real conversations. We're connecting dots between centuries—seeing how Orwell predicted our digital surveillance, how Romantic poets invented influencer culture, and how Victorian Gothic basically invented modern horror and sci-fi.</div>
+        </div>
+
+        <div class="drake-meme">
+            <div class="drake-emoji">🙅‍♂️</div>
+            <div class="drake-text drake-no">Stressing about timed exams and memorization</div>
+            <div class="drake-emoji">👉</div>
+            <div class="drake-text drake-yes">Fun, engaging class with meaningful discussions</div>
+        </div>
+
+        <div class="info-grid">
+            <div class="info-card">
+                <h3>⏰ When</h3>
+                <p>TR 10:30-11:45 AM</p>
+            </div>
+            <div class="info-card">
+                <h3>📍 Where</h3>
+                <p>Burns Hall</p>
+            </div>
+            <div class="info-card">
+                <h3>🎓 Credit</h3>
+                <p>Standard OR Honors</p>
+            </div>
+            <div class="info-card">
+                <h3>✅ Requirement</h3>
+                <p>Humanities</p>
+            </div>
+            <div class="info-card">
+                <h3>🚀 Prerequisites</h3>
+                <p>None Required!</p>
+            </div>
+            <div class="info-card">
+                <h3>📚 Format</h3>
+                <p>Discussion-Based</p>
+            </div>
+        </div>
+
+        <div class="literati-flex">
+            <div class="big-text">Why This Class Hits Different:</div>
+            <div class="small-text">From Romantic rebels to modern icons, this course takes you on a wild ride through British lit from the 1800s to today. Think moody poets (the OG emos 🎸), Victorian drama (the binge-worthy Netflix of its time 📺), and modernism (punk rock meets literature 🤘).</div>
+        </div>
+
+        <div class="highlights">
+            <h3>What We're Reading (And Why You'll Love It):</h3>
+            <ul>
+                <li><strong>The Romantics</strong> 🎸 The original emo band of literature.</li>
+                <li><strong><em>Wuthering Heights</em></strong> 🌪️ Toxic drama. Heathcliff = Red Flag.</li>
+                <li><strong>Browning's Poetry</strong> ✍️ No cap, her poems are a whole mood.</li>
+                <li><strong><em>Dracula</em></strong> 🧛 The OG anti-hero.</li>
+                <li><strong><em>The Lord of the Rings</em></strong> 🧙‍♂️ Fantasy before Marvel.</li>
+                <li><strong><em>1984</em></strong> 👁️ Still feels way too real.</li>
+                <li><strong><em>Orlando</em></strong> ✨ Centuries-spanning identity journey.</li>
+                <li><strong><em>The Snapper</em></strong> 🐟 Hilarious, wild, and heartwarming.</li>
+                <li><strong><em>Outlander</em></strong> ⏳ Time travel, romance, and Scottish history.</li>
+                <li><strong><em>Binti</em></strong> 🚀 Mind-bending cosmic journey.</li>
+                <li><strong><em>Oscar and Lucinda</em></strong> 🇦🇺 Risky love and chaotic gambling.</li>
+                <li><strong><em>On Beauty</em></strong> 🎨 A messy family drama at a college.</li>
+            </ul>
+        </div>
+
+        <div class="literati-flex">
+            <div class="big-text">Me: "This is just some old book"</div>
+            <div class="small-text">Also me after reading it: "Wait, this character is literally me"</div>
+        </div>
+
+        <div class="cta">
+            <h3>Ready to Enroll?</h3>
+            <p>Search <strong>ENGL 2123</strong> in Workday class schedule to enroll</p>
+        </div>
+    </div>
+</body>
+</html>
